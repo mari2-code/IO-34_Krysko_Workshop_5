@@ -1,0 +1,4 @@
+../Core/Src/CS43L22.c:3:6:CS43L22_WriteReg	1
+../Core/Src/CS43L22.c:11:6:CS43L22_Init	1
+../Core/Src/CS43L22.c:53:6:CS43L22_BeepStop	1
+../Core/Src/CS43L22.c:58:6:CS43L22_BeepSingle	2
